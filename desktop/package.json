@@ -1,0 +1,8 @@
+{
+  "name": "tradegrade",
+  "version": "0.1.0",
+  "description": "Local trading journal",
+  "author": "TradeGrade",
+  "main": "electron.cjs",
+  "private": true
+}

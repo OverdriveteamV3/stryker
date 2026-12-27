@@ -1,0 +1,40 @@
+{
+  "appId": "com.tradegrade.journal",
+  "productName": "TradeGrade",
+  "executableName": "TradeGrade",
+  "directories": {
+    "output": "../release"
+  },
+  "files": [
+    "electron.cjs",
+    "server.mjs",
+    "dist/**/*",
+    "icon.icns",
+    "package.json"
+  ],
+  "electronVersion": "44.4.3",
+  "asar": true,
+  "npmRebuild": false,
+  "nodeGypRebuild": false,
+  "mac": {
+    "category": "public.app-category.finance",
+    "icon": "icon.icns",
+    "identity": "-",
+    "hardenedRuntime": false,
+    "gatekeeperAssess": false,
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "dmg": {
+    "title": "Install TradeGrade",
+    "icon": "icon.icns",
+    "contents": [
+      { "x": 160, "y": 190, "type": "file" },
+      { "x": 430, "y": 190, "type": "link", "path": "/Applications" }
+    ]
+  }
+}

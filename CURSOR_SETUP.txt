@@ -1,0 +1,10 @@
+TRADEGRADE — CURSOR SETUP
+
+1. Unzip tradegrade-cursor.zip and open the tradegrade folder in Cursor.
+2. Run: pnpm install
+3. Run: pnpm dev
+4. Open the local URL printed by the command.
+
+The journal and chart screenshots are stored in this browser using localStorage. They do not sync across devices. The news API uses Google News RSS headlines for ticker, sector, DXY, and US10Y. A simple headline rule suggests News direction; review actual articles and override it when needed. News is not an accurate financial sentiment engine. The earnings calendar loads the next 30 weekdays from Nasdaq, including the report time, EPS estimate, year-ago EPS, and fiscal quarter.
+
+Scoring: 105 total. News (5) and Top Down (7) are shared; the other eight weights are divided evenly among 5m, 15m, and 30m. Net score = absolute difference between long and short points. A >= 70, B >= 50, C >= 30; otherwise no trade. Neutral and unset add no points. Win rate and realized P&L use closed trades only.
